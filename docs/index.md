@@ -2,8 +2,8 @@
 layout: home
 hero:
   name: CheckCode
-  text: Deterministic structural metrics for code written with AI
-  tagline: Measure file and function size, complexity, and dependency cycles, and track them with baselines and diffs.
+  text: Metric-driven review and refactoring with measurable verification
+  tagline: CheckCode combines deterministic structural metrics with a staged agent skill suite for review, planning, and verification.
   actions:
     - theme: brand
       text: Get started

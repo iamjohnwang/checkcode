@@ -6,18 +6,20 @@ CheckCode is a code metrics tool for software projects. It measures file and fun
 
 ## Status
 
-v0.1.0, pre-release. The npm package (`@oddcraft/checkcode`) is not published yet; install from a checkout. The current adapter analyzes TypeScript/JavaScript only.
+v0.1.0. Install from npm (`npm install -g @oddcraft/checkcode`). The current adapter analyzes TypeScript/JavaScript only.
 
 ## Quickstart
 
-From a checkout:
+Install globally:
 
 ```bash
-npm ci
-npm run build
-node dist/cli.js --help
-# optional: make the checkcode command available
-npm link
+npm install -g @oddcraft/checkcode
+```
+
+Or run without a global install:
+
+```bash
+npx @oddcraft/checkcode --help
 ```
 
 In a project:

@@ -9,7 +9,21 @@ CheckCode analyzes a repository and produces structural metrics, findings, and c
 
 ## Install
 
-CheckCode is currently in pre-release. From a checkout:
+Install globally from npm:
+
+```bash
+npm install -g @oddcraft/checkcode
+```
+
+Or run without a global install:
+
+```bash
+npx @oddcraft/checkcode --help
+```
+
+The global command is `checkcode`.
+
+From a checkout (for development):
 
 ```bash
 git clone https://github.com/iamjohnwang/checkcode.git
@@ -18,14 +32,6 @@ npm ci
 npm run build
 npm link
 ```
-
-After the npm package is published, install it globally instead:
-
-```bash
-npm install -g @oddcraft/checkcode
-```
-
-The global command is `checkcode`.
 
 ## Initialize a project
 
