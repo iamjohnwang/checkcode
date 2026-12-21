@@ -1,6 +1,6 @@
 {
   "name": "@oddcraft/checkcode",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Metric-driven review and refactoring with measurable verification for code written with AI.",
   "repository": {
     "type": "git",
@@ -17,7 +17,8 @@
   "files": [
     "dist",
     "skills",
-    "docs"
+    "docs",
+    "!docs/.vitepress/**"
   ],
   "publishConfig": {
     "access": "public"

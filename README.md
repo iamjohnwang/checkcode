@@ -6,7 +6,7 @@ CheckCode is a code metrics tool for software projects. It measures file and fun
 
 ## Status
 
-v0.1.0. Install from npm (`npm install -g @oddcraft/checkcode`). The current adapter analyzes TypeScript/JavaScript only.
+v0.1.1. Install from npm (`npm install -g @oddcraft/checkcode`). The current adapter analyzes TypeScript/JavaScript only.
 
 ## Quickstart
 

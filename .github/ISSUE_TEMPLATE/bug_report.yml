@@ -11,7 +11,7 @@ body:
     attributes:
       label: CheckCode version
       description: Output of `checkcode --version` or the commit SHA you built from.
-      placeholder: "0.1.0"
+      placeholder: "0.1.1"
     validations:
       required: true
   - type: input
