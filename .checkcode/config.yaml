@@ -1,0 +1,15 @@
+schemaVersion: 1
+include:
+  - "**/*"
+exclude: []
+analyzers:
+  typescript:
+    include:
+      - "**/*"
+thresholds:
+  fileLoc: 800
+  functionLoc: 80
+  complexity: 25
+  dependencyCycle: true
+gate:
+  enabled: false

@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a problem with CheckCode
+title: "bug: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please remove secrets or private paths from logs and reports before submitting.
+  - type: input
+    id: version
+    attributes:
+      label: CheckCode version
+      description: Output of `checkcode --version` or the commit SHA you built from.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Node.js version, and package manager.
+      placeholder: "Windows 11, Node 22, npm 11"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Minimal project inputs and commands that reproduce the problem.
+      placeholder: |
+        1. Run `checkcode scan --format summary` in a repository containing ...
+        2. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Error messages, summary output, or report fragments. Remove secrets first.
+      render: text
+    validations:
+      required: false

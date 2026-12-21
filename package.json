@@ -1,0 +1,58 @@
+{
+  "name": "@oddcraft/checkcode",
+  "version": "0.1.0",
+  "description": "Metric-driven review and refactoring with measurable verification for code written with AI.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamjohnwang/checkcode.git"
+  },
+  "homepage": "https://github.com/iamjohnwang/checkcode#readme",
+  "bugs": {
+    "url": "https://github.com/iamjohnwang/checkcode/issues"
+  },
+  "type": "module",
+  "bin": {
+    "checkcode": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "docs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/write-build-info.mjs",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build",
+    "pretest": "npm run build",
+    "selfcheck": "npm run build && node dist/cli.js scan --format markdown",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "keywords": [
+    "code-metrics",
+    "static-analysis",
+    "typescript",
+    "refactoring",
+    "ai"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.0",
+    "minimatch": "^11.0.12",
+    "typescript": "^5.9.3",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.0",
+    "vitepress": "^1.6.4",
+    "vitest": "^4.1.12"
+  },
+  "author": "John Wang <iamjohnwang@hotmail.com> (https://github.com/iamjohnwang)"
+}

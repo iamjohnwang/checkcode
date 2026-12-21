@@ -1,0 +1,2 @@
+# Exceptions affect policy evaluation, not raw measurements.
+exceptions: []

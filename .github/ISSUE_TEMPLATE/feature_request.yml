@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest an improvement for CheckCode
+title: "feat: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea. For larger behavior changes, we may discuss the design and scope in this issue before implementation.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem are you trying to solve, and who is affected?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What should CheckCode do differently? Include example commands or output if helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches or workarounds you considered.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Related issues, repository shapes, or metrics constraints.
+    validations:
+      required: false
